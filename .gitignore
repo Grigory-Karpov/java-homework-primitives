@@ -1,0 +1,6 @@
+# Файлы IntelliJ IDEA
+.idea/
+*.iml
+
+# Скомпилированный код
+out/
